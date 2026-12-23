@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/hfa-logo.png" alt="HFA crescent moon raven logo" width="132"></p>
+
 # HFA Tools
 
 A library of generic resources commonly used in software development.
